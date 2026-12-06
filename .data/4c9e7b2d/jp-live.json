@@ -1,0 +1,11 @@
+{
+  "sites": [],
+  "parses": [],
+  "lives": [
+    {
+      "name": "日本活跃 · IPTV-org",
+      "type": 0,
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/iptv-org/iptv/master/streams/jp.m3u"
+    }
+  ]
+}
